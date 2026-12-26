@@ -1,11 +1,12 @@
 <div align="center">
 
-# Sift
+<img src="assets/banner.svg" alt="Sift ? A calm, smart file sorter for Windows" width="100%" />
+
+<br />
+<br />
 
 **A calm, smart file sorter for Windows.**  
 Point it at Downloads. Let it keep the mess under control.
-
-Built with Rust + egui.
 
 </div>
 
