@@ -3,7 +3,10 @@
 <img src="assets/banner.svg" alt="Sift ? A calm, smart file sorter for Windows" width="100%" />
 
 <br />
-<br />
+
+<img src="assets/logo.svg" alt="Sift logo" width="96" />
+
+# Sift
 
 **A calm, smart file sorter for Windows.**  
 Point it at Downloads. Let it keep the mess under control.
@@ -49,6 +52,26 @@ Rules are applied top to bottom. First match wins.
 - **Safe moves** — name conflicts get a numeric suffix; Sift never moves its own executable
 - Dark, clean Anclav-inspired UI
 
+## Install
+
+### Option 1 ? Download (recommended)
+
+1. Open the [latest release](https://github.com/synt2x/sift/releases/latest).
+2. Download **`Sift.exe`** from Assets.
+3. Run `Sift.exe`.
+
+> Windows SmartScreen may show a warning because the app is not code-signed yet. Click **More info** ? **Run anyway**.
+
+### Option 2 ? Build from source
+
+```powershell
+git clone https://github.com/synt2x/sift.git
+cd sift
+cargo build --release
+```
+
+The binary will be at `target/release/smart_file_sorter_rs.exe`.
+
 ## How it works
 
 1. Run `Sift.exe`.
@@ -57,20 +80,6 @@ Rules are applied top to bottom. First match wins.
 4. Click **Move selected** or **Move all**.
 5. Turn on **Watch folder** to auto-sort new files in the background.
 
-## Build
-
-### Prerequisites
-
-- [Rust](https://rustup.rs/) (stable)
-- Windows 10/11
-
-### Build a release exe
-
-```powershell
-cargo build --release
-```
-
-The binary will be at `target/release/smart_file_sorter_rs.exe`.
 
 ## Project structure
 
