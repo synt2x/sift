@@ -1,43 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Sift logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Sift logo">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e1e1e"/>
-      <stop offset="100%" stop-color="#111111"/>
+      <stop offset="0%" stop-color="#1b1b1b"/>
+      <stop offset="100%" stop-color="#0d0d0d"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f08a3a"/>
-      <stop offset="100%" stop-color="#d45f14"/>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9a4a"/>
+      <stop offset="100%" stop-color="#d45a10"/>
     </linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <linearGradient id="orangeSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dd6a1f" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#dd6a1f" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
       <feMerge>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
   </defs>
 
-  <!-- icon background -->
-  <rect x="16" y="16" width="224" height="224" rx="56" fill="url(#bg)"/>
-  <rect x="16.5" y="16.5" width="223" height="223" rx="55.5" fill="none" stroke="#2f2f2f" stroke-width="1"/>
+  <!-- background -->
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#bg)"/>
+  <rect x="32.5" y="32.5" width="447" height="447" rx="111.5" fill="none" stroke="#303030" stroke-width="1"/>
+  <circle cx="360" cy="150" r="140" fill="#dd6a1f" fill-opacity="0.06"/>
 
-  <!-- sift funnel mark -->
+  <!-- abstract S / sift mark -->
   <g filter="url(#glow)">
-    <path d="M72 78 H184 L146 132 V170 L110 188 V132 Z"
-          fill="url(#accent)" fill-opacity="0.18" stroke="url(#accent)" stroke-width="6" stroke-linejoin="round"/>
+    <!-- top stream -->
+    <path d="M150 168
+             C150 136 176 118 214 118
+             H312
+             C344 118 362 132 362 154
+             C362 176 344 190 312 190
+             H228
+             C206 190 194 200 194 216
+             C194 232 206 242 228 242
+             H322
+             C354 242 372 258 372 284
+             C372 316 346 340 304 340
+             H196
+             C164 340 146 324 146 300"
+          fill="none" stroke="url(#orange)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- sorted dots falling through -->
-  <circle cx="128" cy="148" r="5" fill="#f08a3a"/>
-  <circle cx="116" cy="168" r="3.5" fill="#dd6a1f" fill-opacity="0.85"/>
-  <circle cx="140" cy="170" r="3.5" fill="#dd6a1f" fill-opacity="0.85"/>
-  <circle cx="128" cy="186" r="2.8" fill="#d45f14" fill-opacity="0.75"/>
+  <!-- sorting dots (files dropping into order) -->
+  <circle cx="332" cy="286" r="10" fill="#ff9a4a"/>
+  <circle cx="304" cy="318" r="7" fill="#dd6a1f" fill-opacity="0.9"/>
+  <circle cx="276" cy="344" r="5.5" fill="#c85a16" fill-opacity="0.8"/>
 
-  <!-- top line accent -->
-  <rect x="84" y="78" width="88" height="6" rx="3" fill="url(#accent)"/>
-
-  <!-- subtle sparkles/files -->
-  <rect x="86" y="58" width="18" height="5" rx="2.5" fill="#3a3a3a"/>
-  <rect x="110" y="58" width="34" height="5" rx="2.5" fill="#444444"/>
-  <rect x="150" y="58" width="14" height="5" rx="2.5" fill="#3a3a3a"/>
+  <!-- subtle guide lines -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round">
+    <line x1="156" y1="372" x2="356" y2="372"/>
+    <line x1="176" y1="392" x2="336" y2="392"/>
+  </g>
 </svg>
