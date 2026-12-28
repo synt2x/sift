@@ -75,15 +75,15 @@
     <text x="36" y="24" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" fill="#d4d4d4" letter-spacing="1.2">WINDOWS UTILITY</text>
 
     <!-- wordmark -->
-    <text x="0" y="126" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="128" font-weight="700" fill="#ededed" letter-spacing="2">Sift</text>
-    <rect x="282" y="92" width="12" height="12" rx="3" fill="#dd6a1f" filter="url(#softGlow)"/>
+    <text x="0" y="136" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="156" font-weight="800" fill="#f2f2f2" letter-spacing="1">Sift</text>
+    <rect x="338" y="96" width="14" height="14" rx="3" fill="#dd6a1f" filter="url(#softGlow)"/>
 
     <!-- tagline -->
-    <text x="2" y="182" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" fill="#cfcfcf">A calm, smart file sorter for Windows.</text>
-    <text x="2" y="228" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" fill="#9a9a9a">Preview. Sort. Undo. Keep Downloads clean.</text>
+    <text x="2" y="196" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" fill="#cfcfcf">A calm, smart file sorter for Windows.</text>
+    <text x="2" y="242" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="26" fill="#9a9a9a">Preview. Sort. Undo. Keep Downloads clean.</text>
 
     <!-- pills -->
-    <g transform="translate(2 280)">
+    <g transform="translate(2 292)">
       <rect x="0" y="0" rx="12" width="120" height="46" fill="#1a1a1a" stroke="#2e2e2e"/>
       <text x="30" y="29" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" fill="#d8d8d8">Rules</text>
 
