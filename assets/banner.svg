@@ -42,23 +42,12 @@
 
   <!-- logo mark -->
   <g transform="translate(560 130)">
-    <rect x="0" y="0" width="160" height="160" rx="46" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="159" height="159" rx="45.5" fill="none" stroke="#dd6a1f" stroke-opacity="0.12" stroke-width="1"/>
-    <g filter="url(#soft)">
-      <path d="M42 48 H118 L88 86 V106 L72 116 V86 Z" fill="url(#accent)" fill-opacity="0.18" stroke="url(#accent)" stroke-width="4.5" stroke-linejoin="round"/>
-      <path d="M48 48 H112" stroke="#ffb07a" stroke-width="3.5" stroke-linecap="round"/>
-    </g>
-    <g fill="#f2f2f2" fill-opacity="0.9">
-      <rect x="54" y="34" width="9" height="3" rx="1.5"/>
-      <rect x="66" y="34" width="20" height="3" rx="1.5"/>
-      <rect x="89" y="34" width="7" height="3" rx="1.5"/>
-    </g>
-    <g fill="url(#accent)">
-      <circle cx="80" cy="96" r="4.5"/>
-      <circle cx="73" cy="108" r="3" fill-opacity="0.85"/>
-      <circle cx="87" cy="108" r="3" fill-opacity="0.85"/>
-      <circle cx="80" cy="118" r="2.2" fill-opacity="0.7"/>
-    </g>
+    <rect x="0" y="0" width="160" height="160" rx="44" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+    <path d="M112 44 H60 c-8 0-13 4-13 11 s5 11 13 11 h36 c8 0 13 4 13 11 s-5 11-13 11 H48"
+          fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="44" y="104" width="72" height="4" rx="2" fill="#ededed" opacity="0.2"/>
+    <rect x="44" y="114" width="52" height="4" rx="2" fill="url(#accent)" opacity="0.9"/>
+    <rect x="44" y="124" width="32" height="4" rx="2" fill="#ededed" opacity="0.35"/>
   </g>
 
   <!-- name -->
