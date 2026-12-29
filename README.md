@@ -1,9 +1,13 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Sift — a calm smart file sorter for Windows" width="100%" />
+  <img src="assets/banner.svg" alt="Sift ? a calm smart file sorter for Windows" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sift-v0.1.0-1E1E1E?style=for-the-badge&labelColor=141414&color=DD6A1F" alt="Sift v0.1.0" />
+  <a href="https://github.com/synt2x/sift/releases/latest"><img src="https://img.shields.io/badge/INSTALL-Sift.exe-DD6A1F?style=for-the-badge&labelColor=141414&logo=windows&logoColor=FFFFFF" alt="Install Sift" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v0.1.0-1E1E1E?style=for-the-badge&labelColor=141414&color=DD6A1F" alt="v0.1.0" />
   <img src="https://img.shields.io/badge/platform-Windows-1E1E1E?style=for-the-badge&labelColor=141414&logo=windows&logoColor=DD6A1F" alt="Windows" />
   <img src="https://img.shields.io/badge/Rust-egui-1E1E1E?style=for-the-badge&labelColor=141414&logo=rust&logoColor=DD6A1F" alt="Rust + egui" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1E1E1E?style=for-the-badge&labelColor=141414&logo=opensourceinitiative&logoColor=DD6A1F" alt="MIT License" /></a>
