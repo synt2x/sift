@@ -16,13 +16,16 @@
 
 ## { About }
 
-Downloads turns into a pile fast. Sift keeps it tidy without getting in the way:
+Downloads is usually the messiest folder on a Windows PC. Installers, archives, screenshots, PDFs, torrents, random videos — everything lands in one place and stays there.
 
-- **Preview before moving** — scan first, see exactly where each file goes.
-- **Rules you control** — match by extension, name, or size. Enable, disable, reorder.
-- **Undo when needed** — roll back the last batch or a specific move from the log.
-- **Quiet background mode** — lives in the system tray and sorts new files automatically.
-- **Simple and local** — no accounts, no cloud, no nonsense. Just a small desktop app.
+Sift is a small desktop app I built to fix that. It watches a folder, matches files against rules, and sorts them into clean subfolders automatically (or only when you confirm).
+
+- **Preview before moving** — scan the folder first and see exactly what will go where before anything changes.
+- **Rules you control** — match files by extension, by part of the name, and by size (min/max KB). Rules are applied top to bottom, so you can set priorities. You can add your own rules, disable built-ins, reorder them, or reset to defaults.
+- **Undo when needed** — every move is recorded. If something went to the wrong place, undo the last batch or roll back specific entries from the activity log.
+- **Quiet background mode** — turn on folder watching and Sift keeps working in the system tray. It waits for files to finish downloading, then sorts them automatically.
+- **Safe by default** — Sift never moves its own executable, skips incomplete downloads (`.tmp`, `.crdownload`, `.part`), and adds a numeric suffix if a file with the same name already exists.
+- **Simple and local** — no accounts, no cloud, no telemetry, no background services you didn’t ask for. Config and log stay on your machine in `%APPDATA%\SmartFileSorterRs`.
 
 ## { What it sorts }
 
